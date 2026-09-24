@@ -3,12 +3,12 @@ import dr_zaidi from "../assets/dr_zaidi.jpg";
 const InstructorSection = () => {
   return (
     <div
-      className="flex flex-col items-center lg:items-stretch bg-custom-blue-100/50 px-5 py-5 w-full max-h-screen lg:justify-center lg:px-25 lg:flex-row lg:py-15"
+      className="flex flex-col items-center bg-custom-blue-100/50 px-5 py-5 w-full lg:items-stretch lg:justify-center lg:px-25 lg:flex-row lg:py-15"
       id="meet_instructor"
     >
-      <div className="order-2 flex flex-col overflow-hidden bg-custom-white-100 drop-shadow-xl/10 rounded-tl-2xl rounded-bl-2xl lg:order-1 lg:w-8/12 lg:p-10">
+      <div className="order-2 flex flex-col overflow-hidden bg-custom-white-100 drop-shadow-xl/10 w-full p-4 rounded-b-xl lg:rounded-tl-2xl lg:rounded-bl-2xl lg:order-1 lg:w-8/12 lg:p-10">
         <span className=" lg:self-center">
-          <div className="text-4xl pb-5">Meet your Instructor</div>
+          <div className="text-3xl lg:text-4xl pb-4">Meet your Instructor</div>
           <p>
             Strategic, community-driven academic leader with 20+ years of
             experience advancing research excellence, partnership development,
@@ -38,10 +38,12 @@ const InstructorSection = () => {
           </p>
         </span>
       </div>
-      <img
-        src={dr_zaidi}
-        className="order-1 object-cover w-full lg:object-center lg:h-full lg:rounded-tr-2xl lg:rounded-br-2xl lg:w-4/12 lg:drop-shadow-xl/10 lg:order-2"
-      />
+      <div className="h-80 w-full lg:h-full lg:order-2 lg:drop-shadow-xl/10 lg:w-4/12">
+        <img
+          src={dr_zaidi}
+          className="order-1 object-cover rounded-t-xl lg:object-center h-full w-full lg:object-contain lg:rounded-tr-2xl lg:rounded-br-2xl"
+        />
+      </div>
     </div>
   );
 };

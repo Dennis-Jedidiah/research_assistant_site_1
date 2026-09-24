@@ -11,10 +11,10 @@ const Hero = () => {
     >
       <div className="h-full flex flex-col px-5 justify-center gap-5 lg:pl-25 lg:py-5 lg:w-1/2">
         <span id="hero-text" className="space-y-2">
-          <h1 className="text-5xl text-wrap line-clamp-3 lg:line-clamp-none lg:text-6xl heading-font py-3 text-custom-black-500 text-shadow-lg">
+          <h1 className="text-5xl text-wrap line-clamp-3 heading-font py-3 text-custom-black-500 text-shadow-lg lg:line-clamp-none lg:text-6xl">
             Career Guidance, Just for You!
           </h1>
-          <span className="text-base lg:text-lg">
+          <span className="lg:text-lg">
             Supporting executives, professionals, researchers, and students in
             building impactful résumés, academic portfolios, graduate
             applications, defense slideshows, and thesis/dissertation materials.

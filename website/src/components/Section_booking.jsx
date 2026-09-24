@@ -47,14 +47,14 @@ const BookASession = () => {
   ];
   return (
     <div
-      className="flex flex-col justify-center bg-custom-blue-100/50 gap-4 items-stretch lg:flex-row lg:px-25 lg:py-15"
+      className="flex flex-col justify-center lg:bg-custom-blue-100/50 gap-4 items-stretch p-4 my-4 lg:flex-row lg:px-25 lg:py-15"
       id="book_a_session"
     >
-      <div className="flex flex-col justify-center gap-4 basis-4/8">
-        <h1 className="text-6xl font-bold heading-font text-custom-black-500">
-          Book a session with me
+      <div className="flex flex-col justify-center gap-4 px-0 lg:basis-4/8">
+        <h1 className="text-4xl my-2 text-custom-black-500 lg:text-6xl">
+          Book a session <br/> with me
         </h1>
-        <p className="text-lg font-light text-custom-black-500">
+        <p className="text-lg text-custom-black-500">
           I offer 1:1 coaching sessions for students and early career
           professionals. Sessions are 30-60 minutes long, and can be done via
           Zoom or Google Meet.
@@ -62,7 +62,7 @@ const BookASession = () => {
         <h3 className="text-2xl font-bold text-custom-blue-500">
           What to prepare
         </h3>
-        <ul className="list-disc list-inside">
+        <ul className="list-disc list-inside px-4 lg:px-0">
           {applicationMaterials.map((item, index) => (
             <li key={index}>{item}</li>
           ))}
@@ -70,22 +70,22 @@ const BookASession = () => {
         <h3 className="text-2xl font-bold text-custom-blue-500">
           Policies (simple)
         </h3>
-        <ul className="list-disc list-inside">
+        <ul className="list-disc list-inside px-4 lg:px-0">
           {policiesAndNotes.map((item, index) => (
             <li key={index}>{item}</li>
           ))}
         </ul>
       </div>
-      <div className="flex flex-col bg-custom-blue-500 p-5 rounded-2xl basis-4/8 text-white">
+      <div className="flex flex-col bg-custom-blue-500 p-4 rounded-2xl basis-4/8">
         <div className="space-y-2 text-left">
-          <div className="text-3xl pb-5">Book A Session</div>
+          <div className="text-3xl pb-4 text-white">Book A Session</div>
         </div>
         {showSuccessAlert && (
           <div className="bg-custom-green-500 text-white px-4 py-3 rounded-lg mb-4 text-center font-semibold">
             Form submitted successfully! We'll be in touch soon.
           </div>
         )}
-        <div className="text-lg drop-shadow-xl/10 rounded-lg text-black">
+        <div className="text-lg drop-shadow-xl/10 rounded-lg text-white">
           <form
             action="https://formsubmit.co/9b7dc09472329be01954bc42535785da"
             method="POST"
@@ -145,7 +145,7 @@ const BookASession = () => {
               required
               name="notes"
               placeholder="Tell me what you're aiming for or any deadlines."
-              className="border-1 border-custom-white-200 px-3 py-1 rounded-lg placeholder:text-custom-blue-300 bg-custom-white-100 h-35"
+              className="border text-black border-custom-white-200 px-3 py-1 rounded-lg bg-custom-white-100 h-35"
             />
             <div className="flex items-center gap-3">
               <input type="checkbox" name="contact_agreement" id="" required/>

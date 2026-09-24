@@ -3,7 +3,7 @@ import dr_zaidi from "../assets/dr_zaidi.jpg";
 const InstructorSection = () => {
   return (
     <div
-      className="flex flex-col items-center bg-custom-blue-100/50 px-5 py-5 w-full lg:items-stretch lg:justify-center lg:px-25 lg:flex-row lg:py-15"
+      className="flex flex-col items-center lg:bg-custom-blue-100/50 px-4 py-4 my-4 w-full lg:items-stretch lg:justify-center lg:px-25 lg:flex-row lg:py-15"
       id="meet_instructor"
     >
       <div className="order-2 flex flex-col overflow-hidden bg-custom-white-100 drop-shadow-xl/10 w-full p-4 rounded-b-xl lg:rounded-tl-2xl lg:rounded-bl-2xl lg:order-1 lg:w-8/12 lg:p-10">

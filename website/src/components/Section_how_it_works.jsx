@@ -4,10 +4,10 @@ import { Goal, FolderClosed, Handshake, CheckCircle } from "lucide-react";
 const HowitworksSection = () => {
   return (
     <div
-      className="h-auto flex flex-row items-stretch items-center justify-center py-15 px-25"
-      id="How_it_works"
+    className="h-auto flex flex-col items-center lg:flex-row lg:justify-center lg:py-15 lg:px-25"
+    id="How_it_works"
     >
-      <div className="flex flex-col justify-center w-3/4 p-5">
+      <div className="flex flex-col justify-center px-4 py-4 m-4 bg-white rounded-md drop-shadow-lg lg:shadow-none lg:rounded-none lg:bg-transparent lg:w-3/4">
         <div className="pb-5" id="How_it_works_header">
           <div className="text-base text-custom-blue-400">
             Here's what I offer
@@ -22,9 +22,9 @@ const HowitworksSection = () => {
           advice, and a plan you can confidently follow.
         </p>
       </div>
-      <div className="grid grid-cols-12 grid-rows-3 gap-3 p-5 h-fit">
+      <div className="flex flex-col gap-4 px-4 py-4 h-fit lg:grid lg:grid-cols-12 lg:grid-rows-3 lg:p-5">
         <GridItem
-          border={"bg-orange-100/80 col-span-12 row-span-1"}
+          border={"bg-orange-100/80 lg:row-span-1 lg:col-span-12"}
           color={"text-orange-300"}
           icon={<Goal />}
           title={"Choose a goal"}
@@ -33,7 +33,7 @@ const HowitworksSection = () => {
           }
         />
         <GridItem
-          border={"bg-green-100/80 col-span-6 row-span-2"}
+          border={"bg-green-100/80 lg:row-span-2 lg:col-span-6"}
           color={"text-green-300"}
           icon={<FolderClosed />}
           title={"Send materials"}
@@ -47,7 +47,7 @@ const HowitworksSection = () => {
           }
         />
         <GridItem
-          border={"bg-purple-100/80 col-span-6 row-span-1"}
+          border={"bg-purple-100/80 lg:row-span-1 lg:col-span-6"}
           color={"text-purple-300"}
           icon={<Handshake />}
           title={"Meet + build"}
@@ -56,7 +56,7 @@ const HowitworksSection = () => {
           }
         />
         <GridItem
-          border={"bg-rose-100/80 col-span-6 row-span-1"}
+          border={"bg-rose-100/80 lg:row-span-1 lg:col-span-6"}
           color={"text-rose-300"}
           icon={<CheckCircle />}
           title={"Deliverables"}

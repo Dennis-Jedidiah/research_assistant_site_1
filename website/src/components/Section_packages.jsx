@@ -26,10 +26,10 @@ const Packages = () => {
 
   return (
     <div
-      className="flex flex-col items-center justify-center py-15 px-25 bg-custom-blue-100/50"
+      className="flex flex-col items-center justify-center lg:py-15 lg:px-25 lg:bg-custom-blue-100/50"
       id="packages"
     >
-      <div className="text-center p-5">
+      <div className="text-center p-4">
         <div className="text-center pb-5">
           <div className="text-4xl">Packages</div>
         </div>
@@ -42,7 +42,7 @@ const Packages = () => {
           add One-Stop Career Studio when you’re applying.
         </p>
       </div>
-      <div className="my-5 flex justify-between w-fit mx-25">
+      <div className="my-5 flex flex-col justify-between w-fit lg:flex-row lg:mx-25">
         <PackageCard
           width="w-5/16"
           title={"Pathway Starter (HS)"}

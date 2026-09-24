@@ -34,7 +34,7 @@ const SoloServices = () => {
   ];
   return (
     <div
-      className="flex flex-col items-center justify-center py-15 px-25"
+      className="flex flex-col items-center justify-center lg:py-15 lg:px-25"
       id="solo_services"
     >
       <div className="text-center pb-10">
@@ -88,7 +88,7 @@ const SoloServices = () => {
         />
       </div>
       <span className="my-4 py-2 text-lg font-semibold">Add-ons</span>
-      <div className="grid grid-cols-4 gap-3 w-8/10">
+      <div className="lg:grid lg:grid-cols-4 lg:gap-3 lg:w-8/10">
         <SoloCardRow
           border="items-center rounded-xl shadow-lg"
           title={"Extra revision round"}

@@ -47,7 +47,7 @@ const BookASession = () => {
   ];
   return (
     <div
-      className="flex items-start justify-center px-25 py-15 bg-custom-blue-100/50 gap-4 items-stretch"
+      className="flex flex-col justify-center bg-custom-blue-100/50 gap-4 items-stretch lg:flex-row lg:px-25 lg:py-15"
       id="book_a_session"
     >
       <div className="flex flex-col justify-center gap-4 basis-4/8">

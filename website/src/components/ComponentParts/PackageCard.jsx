@@ -6,7 +6,7 @@ const PackageCard = ({ width, title, body_text, price, package_list }) => {
 
   return (
     <div
-      className={`bg-white p-6 rounded-lg shadow-xl shadow-custom-black-300/60 ${width || "w-fit"} flex flex-col gap-3`}
+      className={`bg-white p-6 rounded-lg shadow-lg shadow-custom-black-300/60 ${width || "w-fit"} flex flex-col gap-3 mx-4 lg:mx-0 lg:shadow-xl`}
     >
       <div className="text-base font-bold">{title}</div>{" "}
       {/* This is the name of the package plan */}

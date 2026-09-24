@@ -7,8 +7,8 @@ const SoloCard = ({
   title_color,
 }) => {
   return (
-    <div className={`flex flex-col gap-2 p-4 ${border}  bg-custom-white-200`}>
-      <div className={`${title_color} w-fit font-bold`}>{title}</div>
+    <div className={`flex flex-col gap-2 p-4 ${border}  bg-custom-white-200 mx-4 lg:mx-0`}>
+    <div className={`${title_color} w-fit font-bold`}>{title}</div>
       {subtitle ? <div className="font-light">{subtitle}</div> : null}
       {price ? (
         <div className="font-semibold text-custom-blue-600 text-xl">{price}</div>

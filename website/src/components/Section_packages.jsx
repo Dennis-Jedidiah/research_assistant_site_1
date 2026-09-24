@@ -26,7 +26,7 @@ const Packages = () => {
 
   return (
     <div
-      className="flex flex-col items-center justify-center lg:py-15 lg:px-25 lg:bg-custom-blue-100/50"
+      className="flex flex-col items-center justify-center p-4 my-4 lg:py-15 lg:px-25 lg:bg-custom-blue-100/50"
       id="packages"
     >
       <div className="text-center p-4">
@@ -42,23 +42,23 @@ const Packages = () => {
           add One-Stop Career Studio when you’re applying.
         </p>
       </div>
-      <div className="my-5 flex flex-col justify-between w-fit lg:flex-row lg:mx-25">
+      <div className="my-5 flex flex-col justify-between gap-8 lg:w-fit lg:flex-row lg:mx-25">
         <PackageCard
-          width="w-5/16"
+          width="lg:w-5/16"
           title={"Pathway Starter (HS)"}
           price={"$220 CAD"}
           body_text={`For high school students who need direction and a plan.`}
           package_list={highSchoolList}
         />
         <PackageCard
-          width="w-5/16"
+          width="lg:w-5/16"
           title={"One-Stop Career Studio"}
           price={"$350 CAD"}
           body_text={`Perfect for internships, summer jobs, and early-career roles.`}
           package_list={careerStudio}
         />
         <PackageCard
-          width="w-5/16"
+          width="lg:w-5/16"
           title={"Application Accelerator"}
           price={"$450 CAD"}
           body_text={`For scholarships, competitive programs, and big application cycles.`}

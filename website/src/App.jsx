@@ -11,21 +11,23 @@ import { BookingProvider } from "./functions/context/BookingContext";
 
 const App = () => {
   return (
-    <div
-      className="bg-slate-100/10"
-      style={{ backgroundImage: `url(${background})` }}
-    >
-      <BookingProvider>
-        <Navbar />
-        <Hero />
-        <InstructorSection />
-        <HowitworksSection />
-        <Packages />
-        <SoloServices />
-        <BookASession />
-        <Footer />
-      </BookingProvider>
-    </div>
+    <>
+      <Navbar />
+      <div
+        className="bg-slate-100/10"
+        style={{ backgroundImage: `url(${background})` }}
+      >
+        <BookingProvider>
+          <Hero />
+          <InstructorSection />
+          <HowitworksSection />
+          <Packages />
+          <SoloServices />
+          <BookASession />
+          <Footer />
+        </BookingProvider>
+      </div>
+    </>
   );
 };
 

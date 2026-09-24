@@ -3,9 +3,9 @@ import { move_to_section } from "../../functions/Pretty_design_functions";
 
 const Navbar = () => {
   return (
-    <nav className="block lg:flex lg:justify-between lg:items-center lg:fixed lg:px-25 lg:bg-white lg:w-full lg:z-100 lg:shadow-md">
+    <nav className="flex bg-white w-full shadow-md fixed lg:justify-between z-100 px-2 lg:items-center lg:px-20">
       <img src={logo} alt="Logo" className="h-20" />
-      <div className="flex gap-4 h-fit items-center">
+      <div className="hidden lg:flex gap-4 h-fit items-center">
         <span
           className="text-custom-black-400 hover:cursor-pointer transition-all duration-[200ms] ease-in-out hover:font-medium"
           onClick={() => move_to_section("meet_instructor")}

@@ -145,7 +145,7 @@ const BookASession = () => {
               required
               name="notes"
               placeholder="Tell me what you're aiming for or any deadlines."
-              className="border text-black border-custom-white-200 px-3 py-1 rounded-lg bg-custom-white-100 h-35"
+              className="border text-black border-custom-white-200 px-3 py-1 rounded-lg bg-custom-white-100 h-30"
             />
             <div className="flex items-center gap-3">
               <input type="checkbox" name="contact_agreement" id="" required/>

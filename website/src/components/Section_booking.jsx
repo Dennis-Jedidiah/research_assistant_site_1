@@ -138,7 +138,7 @@ const BookASession = () => {
                 Scholarship/Portfolio 101
               </option>
             </select>
-            <label htmlFor="">
+            <label htmlFor="" className="text-white">
               Notes (goals, target program/role, deadlines)
             </label>
             <textarea

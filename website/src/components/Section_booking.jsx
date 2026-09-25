@@ -85,7 +85,7 @@ const BookASession = () => {
             Form submitted successfully! We'll be in touch soon.
           </div>
         )}
-        <div className="text-lg drop-shadow-xl/10 rounded-lg text-white">
+        <div className="text-lg drop-shadow-xl/10 rounded-lg">
           <form
             action="https://formsubmit.co/9b7dc09472329be01954bc42535785da"
             method="POST"
@@ -100,11 +100,11 @@ const BookASession = () => {
               value="New submission from the website!"
             />
             <input type="hidden" name="_replyto" value="email" />
-            <label htmlFor="">Your name</label>
+            <label htmlFor="" className="text-white">Your name</label>
             <TextInput name={"name"} placeholder={"your name"} required/>
-            <label htmlFor="">Email</label>
+            <label htmlFor="" className="text-white">Email</label>
             <TextInput name={"email"} placeholder={"you@email.com"} required/>
-            <label htmlFor="">Service</label>
+            <label htmlFor="" className="text-white">Service</label>
             <select
               value={serviceValue}
               onChange={(e) => setServiceValue(e.target.value)}

@@ -10,31 +10,33 @@ const InstructorSection = () => {
         <span className=" lg:self-center">
           <div className="text-3xl lg:text-4xl pb-4">Meet your Instructor</div>
           <p>
-            Strategic, community-driven academic leader with 20+ years of
-            experience advancing research excellence, partnership development,
-            and student-centred learning across education. Accomplished scholar
-            with a nationally recognized mixed-methods research program on
-            migration, race, Islamophobia, gender, and systemic inequality,
-            supported by multiple SSHRC grants.
+            I've spent more than twenty years in academia, and what has stayed
+            with me throughout is a simple belief: research should serve
+            people, not just publications. My work examines migration, race,
+            Islamophobia, gender, and systemic inequality, and it has been
+            supported by several SSHRC grants — support I've never taken for
+            granted.
           </p>
           <p>
-            My unique pairing of qualitative and quantitative methodological
-            expertise, combined with intersectional theoretical frameworks,
-            enables me to generate rigorous evidence, nuanced analysis, and
-            actionable insights that inform school and workplace strategy and
-            community impact. Proven record of initiating and stewarding
-            high-impact partnerships across government, community agencies,
-            school boards, and industry to strengthen regional engagement and
-            school and workplace impact.
+            I've always believed that rigorous data and genuine human insight
+            aren't opposites; the best answers usually come from both. That
+            conviction shaped a book I wrote on the subject, which you're
+            welcome to look into.{" "}
+            <a className="text-custom-blue-500" href="https://www.amazon.ca/Guide-Statistical-Tests-Interpretations-SPSS/dp/1032102101">
+              (Here's a link to my book!)
+            </a>{" "}
+            It has also guided the partnerships I've built with governments,
+            school boards, and community organizations — relationships
+            grounded in real, measurable impact rather than good intentions
+            alone.
           </p>
           <p>
-            With service on key tenure and promotion committees, academic
-            appeals, graduate governance, sexual-violence advisory bodies, and
-            national SSHRC panels, I bring a proven record of strategic
-            leadership, sound judgment, and institution-wide collaboration.
-            Career Studio 101 translates this expertise into practical coaching
-            for students and early-career adults — with clear steps, strong
-            writing, and confidence-building support.
+            Serving on tenure committees, academic appeals boards, and
+            national SSHRC panels has taught me a great deal about what
+            genuinely helps people succeed — and what quietly holds them back.
+            Career Studio 101 is where I put that experience to direct use:
+            practical coaching built on clear guidance, strong writing, and a
+            real sense of confidence in your own path forward.
           </p>
         </span>
       </div>

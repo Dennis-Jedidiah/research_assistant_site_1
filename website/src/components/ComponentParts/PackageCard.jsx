@@ -12,7 +12,6 @@ const PackageCard = ({ width, title, body_text, price, package_list }) => {
       {/* This is the name of the package plan */}
       <div className="flex items-center gap-3">
         <div className="text-3xl font-bold text-custom-blue-500">{price}</div>{" "}
-        <div className="text-gray-500">per month</div>
       </div>{" "}
       {}
       {/* This is just the billing cycle (per month) */}

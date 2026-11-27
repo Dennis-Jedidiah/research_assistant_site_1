@@ -1,4 +1,4 @@
-import dr_zaidi from "../assets/dr_zaidi.jpg";
+import dr_zaidi from "../assets/dr_zaidi.png";
 
 const InstructorSection = () => {
   return (
